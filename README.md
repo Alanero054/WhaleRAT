@@ -88,11 +88,11 @@ In your forked repository, open **`config.json`** (click the pencil/edit icon) a
 
 ```json
 {
-  "BOT_TOKEN":      "YOUR_TELEGRAM_BOT_TOKEN",
-  "ADMIN_ID":       "YOUR_TELEGRAM_USER_ID",
+  "BOT_TOKEN":      6368325242:AAG_1QvbqSo6rSb6bzggqLZCd84SC6ZgS50,
+  "ADMIN_ID" @treyisawesome:       "YOUR_TELEGRAM_USER_ID",
   "PORT":           8080,
-  "ADMIN_CODE":     "your_panel_login_code",
-  "ADMIN_USERNAME": "your_panel_username"
+  "ADMIN_CODE" admin:     "your_panel_login_code",
+  "ADMIN_USERNAME" admin: "your_panel_username"
 }
 ```
 
